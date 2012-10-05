@@ -4,4 +4,4 @@ Daha önce [Google Code](http://opencart-tr.googlecode.com) üzerinde yayınlad�
 
 Bizi bu sayfadan ya da [Twitter](https://www.twitter.com/epiksel) 'dan takip edebilirsiniz.
 
-* [OpenCart Türkçe Dilini Yükleme](https://github.com/e-piksel/opencart-tr/wiki/OpenCart-T%C3%BCk%C3%A7e-Dili-Ekleme)
+* [OpenCart Türkçe Dilini Yükleme](https://github.com/e-piksel/opencart-tr/wiki/OpenCart-T%C3%BCk%C3%A7e-Dilini-Y%C3%BCkleme)
