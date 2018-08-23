@@ -1,5 +1,7 @@
 Türkçe Tam sürümü yüklemediyseniz Türkçe dil dosyalarını yükleyerek kolaylıkla sitenize Türkçe dilini ekleyebilirsiniz.
 
+Güncel rehber için **[Destek Paneli](https://destekpaneli.com/viewtopic.php?t=21)** sitemizi ziyaret edebilirsiniz.
+
 **- Türkçe Dil Ekleme Adımları -**
 
 * İndirdiğiniz Türkçe dil dosyalarını opencart'ı yüklediğiniz dizine yükleyiniz.
